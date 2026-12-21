@@ -15,6 +15,7 @@ const REMOTION_SERVERLESS_TRACE_INCLUDES = [
 ]
 
 const nextConfig = {
+  turbopack: {},
   // Standalone file tracing fails on Windows (ENOENT in collect-build-traces).
   // Set NEXT_OUTPUT_STANDALONE=1 for self-hosted Docker/Linux builds only.
   ...(process.env.NEXT_OUTPUT_STANDALONE === '1' ? { output: 'standalone' } : {}),
